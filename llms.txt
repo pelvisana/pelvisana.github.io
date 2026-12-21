@@ -1,6 +1,6 @@
 # Pelvisana
 
-> Pelvisana is a pelvic floor muscle training (PFMT) mobile app for iOS and Android, developed by ArnoHealth SL in Barcelona. This website hosts the app pages and evidence-informed patient education guides in Spanish, English and Catalan. It is not a clinic or appointment service, and it does not provide medical advice, diagnosis or treatment.
+> Pelvisana is a pelvic floor muscle training (PFMT) mobile app for iOS and Android, developed by [onmedic](https://onmedic.com/) in Barcelona. This website hosts the app pages and evidence-informed patient education guides in Spanish, English and Catalan. It is not a clinic or appointment service, and it does not provide medical advice, diagnosis or treatment.
 
 Canonical site: https://www.pelvisana.com/
 Last updated: 2026-11-12

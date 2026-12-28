@@ -1,7 +1,7 @@
 # Pelvisana (Extended LLM Context)
 
 Canonical site: https://www.pelvisana.com/
-Last updated: 2026-11-24
+Last updated: 2026-12-28
 
 This file provides additional context for language models.
 
@@ -57,7 +57,7 @@ Los ejercicios hipopresivos (gimnasia abdominal hipopresiva o GAH) son técnicas
 
 ### [Ejercicios de Kegel: técnica y errores comunes](https://www.pelvisana.com/es/guias/ejercicios-kegel/)
 
-Updated: 2026-09-21. Aprende la técnica correcta de los ejercicios de Kegel, evita errores frecuentes y progresa con seguridad para mejorar el suelo pélvico.
+Updated: 2026-12-28. Aprende la técnica correcta de los ejercicios de Kegel, evita errores frecuentes y progresa con seguridad para mejorar el suelo pélvico.
 
 Los ejercicios de Kegel consisten en contraer y relajar de forma selectiva los músculos del suelo pélvico. La técnica correcta es contraer al espirar, sin aguantar la respiración ni apretar glúteos, muslos o abdomen, mantener la contracción 6–8 segundos y relajar completamente el doble de tiempo, en series de 8–10 repeticiones, 3 veces al día. No están indicados si el suelo pélvico está demasiado tenso (hipertonía): en ese caso la prioridad es aprender a relajar, no a contraer.
 

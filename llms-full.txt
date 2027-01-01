@@ -1,7 +1,7 @@
 # Pelvisana (Extended LLM Context)
 
 Canonical site: https://www.pelvisana.com/
-Last updated: 2026-12-28
+Last updated: 2027-01-01
 
 This file provides additional context for language models.
 
@@ -42,6 +42,12 @@ El entrenamiento regular del suelo pélvico reduce los episodios de incontinenci
 Updated: 2026-06-12. Aprende a localizar, contraer y relajar el suelo pélvico sin compensar con abdomen, glúteos o respiración bloqueada.
 
 Para contraer el suelo pélvico correctamente, imagina que quieres retener un gas y la orina y cerrar casi al máximo tu vagina mientras espiras. La sensación debería ser interna y ascendente, sin apretar glúteos, muslos ni abdomen y sin aguantar la respiración. Tan importante como contraer es relajar por completo después. Si aparece dolor, tensión persistente o no consigues soltar, conviene pedir valoración especializada.
+
+### [Se me escapa la orina al saltar. ¿Qué anoto en el diario miccional?](https://www.pelvisana.com/es/guias/diario-miccional-escapes-al-saltar/)
+
+Updated: 2027-01-01. Compara dos ejemplos de pérdidas de orina al saltar. Aprende a registrar la hora, la actividad y la urgencia en el diario miccional para tu consulta.
+
+Perder unas gotas de orina al saltar puede ser un síntoma de incontinencia de esfuerzo. En el diario miccional anota la hora, qué hacías, cuánta orina perdiste aproximadamente y si justo antes sentiste una necesidad repentina de orinar. El orden de los hechos ayuda a explicar el episodio en consulta. Una sola anotación no determina la causa.
 
 ### [Dolor pélvico y suelo pélvico: cuándo no forzar](https://www.pelvisana.com/es/guias/dolor-pelvico/)
 
@@ -116,6 +122,12 @@ La vejiga hiperactiva se caracteriza por urgencia urinaria, aumento de frecuenci
 Updated: 2026-08-17. Learn what the pelvic floor is, which symptoms suggest dysfunction, and how to train it with evidence-based exercises.
 
 The pelvic floor is the group of muscles, fascia and ligaments that close the base of the pelvis: they control urinary and faecal continence, support the pelvic organs, and contribute to sexual function and lumbar stability. Pelvic floor muscle training (PFMT) is the first-line conservative intervention recommended by guidelines such as NICE NG123 and the Cochrane review CD005654 for stress incontinence and prolapse. A complete programme is not limited to Kegel exercises: it combines body awareness, correct contraction, active relaxation and functional progression.
+
+### [Leaking urine when jumping? What to put in a bladder diary](https://www.pelvisana.com/en/guides/bladder-diary-leaking-when-jumping/)
+
+Updated: 2027-01-01. Compare two examples of leaking urine when jumping. Learn how to record the time, activity and any urgency in a bladder diary to discuss at your appointment.
+
+Leaking a few drops of urine when you jump can be a symptom of stress incontinence. In a bladder diary, record the time, what you were doing, roughly how much you leaked and whether you felt a sudden need to pee just beforehand. The sequence helps you explain the leak to a clinician. A single entry cannot tell you the cause.
 
 ### [How to contract the pelvic floor correctly](https://www.pelvisana.com/en/guides/how-to-contract-pelvic-floor/)
 
@@ -208,6 +220,12 @@ La bufeta hiperactiva es caracteritza per urgència urinària, augment de freqü
 Updated: 2026-06-12. Aprèn a localitzar, contraure i relaxar el sòl pelvià sense compensar amb abdomen, glutis o respiració bloquejada.
 
 Per contraure el sòl pelvià correctament, imagina que vols retenir un gas i l’orina i tancar gairebé al màxim la vagina mentre exhales. La sensació hauria de ser interna i ascendent, sense prémer glutis, cuixes ni abdomen i sense aguantar la respiració. Tan important com contraure és relaxar completament després. Si apareix dolor, tensió persistent o no aconsegueixes deixar anar, convé demanar una valoració especialitzada.
+
+### [Pèrdues d’orina en saltar. Què anoto al diari miccional?](https://www.pelvisana.com/ca/guides/diari-miccional-perdues-en-saltar/)
+
+Updated: 2027-01-01. Compara dos exemples de pèrdues d’orina en saltar. Aprèn a registrar l’hora, l’activitat i la urgència al diari miccional per explicar-ho a la consulta.
+
+Perdre unes gotes d’orina en saltar pot ser un símptoma d’incontinència d’esforç. Al diari miccional, anota l’hora, què feies, quanta orina has perdut aproximadament i si just abans havies sentit una necessitat sobtada d’orinar. L’ordre dels fets ajuda a explicar l’episodi a la consulta. Una sola anotació no en determina la causa.
 
 ### [Dolor pelvià i sòl pelvià: quan no forçar](https://www.pelvisana.com/ca/guides/dolor-pelvia/)
 
